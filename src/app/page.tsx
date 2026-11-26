@@ -626,7 +626,7 @@ function Footer() {
         <span className="flex items-center gap-4">
           <a href="/privacy" className="hover:text-white transition-colors">Privacy</a>
           <a href="/terms" className="hover:text-white transition-colors">Terms</a>
-          <span>© {new Date().getFullYear()} AutomateItAll</span>
+          <span>© {new Date().getFullYear()} AutomateItAll, Inc.</span>
         </span>
       </div>
     </footer>

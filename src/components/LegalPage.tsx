@@ -42,7 +42,7 @@ export default function LegalPage({
       </main>
 
       <footer className="border-t border-white/5 py-8 px-6 text-sm text-slate-500 text-center">
-        © {new Date().getFullYear()} AutomateItAll
+        © {new Date().getFullYear()} AutomateItAll, Inc.
       </footer>
     </div>
   );
