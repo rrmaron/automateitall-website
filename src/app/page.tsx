@@ -624,6 +624,7 @@ function Footer() {
           automation for any industry
         </span>
         <span className="flex items-center gap-4">
+          <a href="https://evrapps.com/our-sites" className="hover:text-white transition-colors">Our sites</a>
           <a href="/privacy" className="hover:text-white transition-colors">Privacy</a>
           <a href="/terms" className="hover:text-white transition-colors">Terms</a>
           <span>© {new Date().getFullYear()} AutomateItAll, Inc.</span>
